@@ -1,0 +1,46 @@
+{
+  "name": "cosmic-quest",
+  "version": "1.0.0",
+  "description": "Cosmic Quest - BED CA2 coursework project focused on backend systems, REST APIs, authentication, and MySQL.",
+  "keywords": [
+    "node",
+    "nodemon",
+    "express",
+    "mysql2",
+    "GET",
+    "PUT",
+    "POST",
+    "DELETE",
+    "dotenv"
+  ],
+  "homepage": "https://github.com/rudybrrr/cosmic-quest#readme",
+  "bugs": {
+    "url": "https://github.com/rudybrrr/cosmic-quest/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rudybrrr/cosmic-quest.git"
+  },
+  "license": "ISC",
+  "author": "Cosmic Quest",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "init_tables": "node src/configs/createSchema.js && node src/configs/initTables.js",
+    "reset_table": "node src/configs/initTables.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.11"
+  }
+}
+
